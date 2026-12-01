@@ -1,0 +1,25 @@
+# Secrets — NEVER commit. The live bot reads its key from bot-wallet.json
+# at startup; that file must stay on the operator's machine only.
+bot-wallet.json
+*.keystore
+.env
+
+# Runtime state, ledgers and logs (regenerated on every run)
+live-state.json
+state.json
+live-ledger.jsonl
+paper-ledger.jsonl
+*.log
+supervisor.log
+
+# Deps and OS clutter
+node_modules/
+.DS_Store
+
+# Internal working notes (not submission material)
+perintah-untuk-natasha.md
+root-cause-investigation-20261201.md
+altare-deploy/
+
+# Build artifacts
+*.zip
